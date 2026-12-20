@@ -1,73 +1,66 @@
 # Hi, I'm Nijul Jamwal 👋
 
-### BCA Graduate | Aspiring Data Scientist | Python | SQL | Machine Learning | GenAI
+### BCA Graduate | Aspiring AI/ML Engineer
 
-I'm a BCA graduate focused on building practical skills in **Data Science, Data Analytics, Machine Learning, and Generative AI**.
+I'm a recent BCA graduate interested in building practical solutions using **Machine Learning, Generative AI, and Python**.
 
-I enjoy working with data, solving problems, building projects, and continuously improving my technical skills through hands-on learning.
+I enjoy working on real-world problems, exploring AI technologies, and developing projects involving machine learning, RAG-based applications, and AI agents.
 
----
-
-## 🛠️ Skills
-
-- **Programming:** Python
-- **Data Analysis:** Pandas, NumPy
-- **Data Visualization:** Matplotlib, Seaborn
-- **Database:** SQL, MySQL
-- **Machine Learning:** Scikit-learn, Linear Regression, Logistic Regression, Decision Tree, Random Forest
-- **Generative AI:** RAG, LLMs, Embeddings, FAISS, Ollama
-- **Tools:** Git, GitHub, Jupyter Notebook, Streamlit
+I'm currently looking for an opportunity as an **AI/ML Engineer, Machine Learning Engineer, or Data Science Intern** where I can contribute, learn from experienced developers, and grow professionally.
 
 ---
 
-## 🚀 Projects
+### 🛠️ Technical Skills
 
-### 📊 Telco Customer Churn Prediction & Retention Analytics
-- Analyzed customer data to identify factors associated with customer churn.
-- Performed data cleaning, EDA, feature engineering, and preprocessing.
-- Built and compared Logistic Regression, Decision Tree, and Random Forest models.
-- Evaluated models using Precision, Recall, F1-score, and ROC-AUC.
-- Generated insights to support customer retention strategies.
-
-### 📈 Retail Sales Analytics & Demand Forecasting
-- Analyzed transactional retail data to identify sales trends and patterns.
-- Performed data cleaning, SQL analysis, and exploratory data analysis.
-- Created revenue and time-based features for sales analysis.
-- Applied forecasting techniques to estimate future demand.
-- Generated business insights from historical sales data.
-
-### 🤖 RAG-Based Annual Report Analyst
-- Built a RAG application for asking questions about annual report PDFs.
-- Extracted and chunked PDF text for information retrieval.
-- Generated embeddings and stored them using FAISS.
-- Retrieved relevant sections based on user queries.
-- Used a local LLM with Ollama to generate answers based on the retrieved information.
+- **Programming:** Python, SQL
+- **Data Science:** Pandas, NumPy, Matplotlib, Scikit-learn
+- **Machine Learning:** Classification, Regression, Model Evaluation
+- **Deep Learning:** TensorFlow, PyTorch (familiarity)
+- **Generative AI:** LLMs, RAG, LangChain, LangGraph, Ollama
+- **Vector Database:** FAISS
+- **Database:** MySQL, DuckDB
+- **Tools:** Git, GitHub, Jupyter Notebook, Google Colab
 
 ---
 
-## 📜 Certifications
+### 🚀 Featured Projects
 
-- **IBM Data Science Professional Certificate** — IBM / Coursera
-- **Python + AI + ML/Ds Training** — Excellence Technology
+**1. AI Data Analyst – Agentic Analytics & RAG System**
+
+- Developed a system that allows users to ask questions about datasets using natural language.
+- Used LangGraph and Ollama for agent-based workflows.
+- Integrated DuckDB for SQL-based data analysis and FAISS for retrieval.
+- Included data processing, visualisation, and machine learning capabilities.
+
+**2. RAG-Based Annual Report Analyst**
+
+- Built a PDF question-answering system using Retrieval-Augmented Generation.
+- Used PyMuPDF for text extraction, Sentence Transformers for embeddings, and FAISS for retrieval.
+- Integrated Ollama and Streamlit to answer questions using relevant sections of annual reports.
+
+**3. Telecom Customer Churn Prediction**
+
+- Analysed 7,043 customer records to understand churn patterns.
+- Compared Logistic Regression, Decision Tree, and Random Forest models.
+- Achieved 81% accuracy and 60% F1-score with the selected model.
+- Identified customer tenure and contract type as important churn-related factors.
 
 ---
 
-## 🎯 Currently Seeking
+### 🎓 Education
 
-I am currently looking for **Data Science, Data Analytics, Machine Learning, or Python-related internship and entry-level opportunities**.
-
-I'm looking for an opportunity where I can apply my skills to real-world problems, contribute to a team, learn from experienced professionals, and continue growing as a Data Scientist.
-
-📩 **Open to opportunities and collaborations!**
+**Bachelor of Computer Applications (BCA)**  
+Sri Sai University, Palampur, Himachal Pradesh
 
 ---
 
-## 📫 Connect With Me
+### 📫 Connect With Me
 
-- **LinkedIn:** https://www.linkedin.com/in/nijul-jamwal-51b7b83b8/
 - **Email:** nijuljamwal555@gmail.com
+- **LinkedIn:** https://linkedin.com/in/nijul-jamwal-51b7b83b
+- **Portfolio:** https://nijul-jamwal-portfolio.vercel.app
 - **GitHub:** https://github.com/RJNIJUL
 
 ---
 
-⭐ Feel free to explore my repositories and projects!
+*Open to AI/ML opportunities, internships, and real-world projects. Always learning and building!* 🚀
